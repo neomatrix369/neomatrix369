@@ -117,7 +117,7 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 | **Win** | **UK AI Agent Lab** (Imperial × Google DeepMind) — Winner, Track 1 · Self-Improving Research Team (with Shritesh Jamulkar) | [Repo ↗](https://github.com/neomatrix369/self-improving-teams) · [Post ↗](https://lnkd.in/p/e93UGCsW) |
 | **Win** | **Agent vs Wall Street** (AI Tinkerers London) — 2nd Accuracy Track · Winner Social Media Track (with Devansh Karia & Jack Marshall) | [Post ↗](https://lnkd.in/p/emeGxSe4) |
 | **Results** | **Poolside Research Hackathon** · py-bug-trace (team Toolside) — 29-model sweep; Laguna-XS.2 inverted difficulty | [Post ↗](https://lnkd.in/p/e8ernHbX) |
-| **Entry** | **micro1 Eval Hackathon** — eval of whether frontier models trust a stale source over a legitimate one when triaging security-scanner findings (6 models, 16 trap/twin tasks, deterministic grader) | [Video ↗](https://youtu.be/kneWQVwt1N0) |
+| **Entry** | **micro1 Eval Hackathon** (Oct 30 – Nov 9, 2026, $10k prize pool) — eval of whether frontier models trust a stale source over a legitimate one when triaging security-scanner findings (6 models, 16 trap/twin tasks, deterministic grader) | [Video ↗](https://youtu.be/kneWQVwt1N0) · [Event ↗](https://www.hackerrank.com/event/micro1-eval-hackathon) · [micro1 on LinkedIn ↗](https://www.linkedin.com/posts/micro1_on-october-30th-were-kicking-off-the-micro1-activity-7515609978750279681-Hw15) · [micro1 on X ↗](https://x.com/micro1_ai/status/2109844618003288116) |
 | **Results** | **Playgroup** · UK Charity Doc Extract — multi-provider LLM extraction leaderboard & write-up | [Post ↗](https://www.linkedin.com/feed/update/urn:li:share:7498176346951426048/) |
 
 </details>
