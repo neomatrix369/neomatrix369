@@ -117,6 +117,7 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 | **Win** | **UK AI Agent Lab** (Imperial × Google DeepMind) — Winner, Track 1 · Self-Improving Research Team (with Shritesh Jamulkar) | [Repo ↗](https://github.com/neomatrix369/self-improving-teams) · [Post ↗](https://lnkd.in/p/e93UGCsW) |
 | **Win** | **Agent vs Wall Street** (AI Tinkerers London) — 2nd Accuracy Track · Winner Social Media Track (with Devansh Karia & Jack Marshall) | [Post ↗](https://lnkd.in/p/emeGxSe4) |
 | **Results** | **Poolside Research Hackathon** · py-bug-trace (team Toolside) — 29-model sweep; Laguna-XS.2 inverted difficulty | [Post ↗](https://lnkd.in/p/e8ernHbX) |
+| **Entry** | **micro1 Eval Hackathon** — eval of whether frontier models trust a stale source over a legitimate one when triaging security-scanner findings (6 models, 16 trap/twin tasks, deterministic grader) | [Video ↗](https://youtu.be/kneWQVwt1N0) |
 | **Results** | **Playgroup** · UK Charity Doc Extract — multi-provider LLM extraction leaderboard & write-up | [Post ↗](https://www.linkedin.com/feed/update/urn:li:share:7498176346951426048/) |
 
 </details>
