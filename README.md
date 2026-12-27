@@ -127,7 +127,7 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 | **Win** | **Agent vs Wall Street** (AI Tinkerers London) — 2nd Accuracy Track · Winner Social Media Track (with Devansh Karia & Jack Marshall) | [Post ↗](https://lnkd.in/p/emeGxSe4) |
 | **Results** | **Poolside Research Hackathon** · py-bug-trace (team Toolside) — 29-model sweep; Laguna-XS.2 inverted difficulty | [Post ↗](https://lnkd.in/p/e8ernHbX) |
 | **Entry** | **micro1 Eval Hackathon** (Oct 30 – Nov 9, 2026, $10k prize pool) — eval of whether frontier models trust a stale source over a legitimate one when triaging security-scanner findings (6 models, 16 trap/twin tasks, deterministic grader) | [Video ↗](https://youtu.be/kneWQVwt1N0) · [Event ↗](https://www.hackerrank.com/event/micro1-eval-hackathon) · [micro1 on LinkedIn ↗](https://www.linkedin.com/posts/micro1_on-october-30th-were-kicking-off-the-micro1-activity-7515609978750279681-Hw15) · [micro1 on X ↗](https://x.com/micro1_ai/status/2109844618003288116) |
-| **Entry** | **White Circle Halo Competition** (Dec 2026) — `ft-mistral` track, team lead | [Write-up ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) |
+| **Entry** | **White Circle Halo Competition** (Nov–Dec 2026) — `ft-mistral` track, team lead | [Write-up ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) |
 | **Entry** | **Reality Check** (AI Engine robotics hackathon, London) — UR12e arm policy in MuJoCo | [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Repo ↗](https://github.com/neomatrix369/digital-twins) |
 | **Results** | **Playgroup** · UK Charity Doc Extract — multi-provider LLM extraction leaderboard & write-up | [Post ↗](https://www.linkedin.com/feed/update/urn:li:share:7498176346951426048/) |
 
@@ -178,8 +178,6 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 <summary><strong>Mentoring & community impact ↓</strong></summary>
 
 <br/>
-
-Mentored across **[KaggleX BIPOC](https://www.linkedin.com/posts/kaggle_kagglex-bipoc-mentorship-program-activity-6985343461356879872-p7xY)** cohorts (2022–2025) and [AIMakerspace](https://aimakerspace.io/) Engineering bootcamp.
 
 I've mentored participants across multiple **[KaggleX BIPOC Mentorship](https://www.linkedin.com/posts/kaggle_kagglex-bipoc-mentorship-program-activity-6985343461356879872-p7xY)** cohorts (**2022–2025**), starting with **December 2022 – March 2023**. Outcomes and feedback are on [LinkedIn](https://www.linkedin.com/in/mani-sarkar/) and [Twitter](http://twitter.com/theNeomatrix369/).
 
