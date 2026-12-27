@@ -34,14 +34,14 @@ Lead software, data & ML engineer, mentor, and community builder — building in
 
 | Project | What it does | Impact |
 |---|---|---|
-| [**agentvetter**](https://github.com/neomatrix369/agentvetter) | Sandboxed security scanning for AI skills and MCP servers — heatmap dashboard, fail-closed agent guard. **[Hosted dashboard →](https://neomatrix369.github.io/demos/agentvetter-dashboard/)** | **16 ⭐ · Python · TypeScript** |
-| [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | **Winner (Track 1) · UK AI Agent Lab (Imperial × Google DeepMind)** — self-improving multi-agent research pipeline using Gemini & Mem0 MCP | **TypeScript** |
-| [**awesome-ai-ml-dl**](https://github.com/neomatrix369/awesome-ai-ml-dl) | Curated AI/ML/DL study notes and resources | **1.7k+ ⭐** |
-| [**rag-params-finder**](https://github.com/neomatrix369/rag-params-finder) | RAG parameter sweep — embeddings × chunking × retrieval before you build. [SIE ecosystem →](https://neomatrix369.github.io/pages/projects.html#sie) | **22 ⭐ · 4 forks** |
-| [**playgroup_202602_docextract**](https://github.com/neomatrix369/playgroup_202602_docextract) | LLM document-extraction benchmark — 122 scored runs across OpenRouter, Doubleword, V7 Go. **[Hosted playground →](https://neomatrix369.github.io/demos/playgroup-202602-docextract/)** | **Python · HTML** |
-| [**falsifybench**](https://github.com/neomatrix369/falsifybench) | Adversarial falsification benchmark for science & engineering agents (`evidence → baseline → falsification check → guarded verdict`) | **TypeScript** |
-| [**HuggingFace Datasets**](https://huggingface.co/neomatrix369/datasets) | 16 evaluation datasets · [Laguna hackathon](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments) contributions | **Active** |
-| [**sie**](https://github.com/neomatrix369/sie) | Fork of [Superlinked's](https://github.com/superlinked/sie) open-source inference server and cluster — my RAG-parameter work builds on it | **Fork · Python** |
+| [**agentvetter**](https://github.com/neomatrix369/agentvetter) | Sandboxed security scanning for AI skills and MCP servers — heatmap dashboard, fail-closed agent guard. **[Hosted dashboard →](https://neomatrix369.github.io/demos/agentvetter-dashboard/)** `Agents` `Security` `GenAI tooling` `MCP` | **16 ⭐ · Python · TypeScript** |
+| [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | **Winner (Track 1) · UK AI Agent Lab (Imperial × Google DeepMind)** — self-improving multi-agent research pipeline using Gemini & Mem0 MCP `Agents` `Multi-agent` `MCP` `Hackathon` | **TypeScript** |
+| [**awesome-ai-ml-dl**](https://github.com/neomatrix369/awesome-ai-ml-dl) | Curated AI/ML/DL study notes and resources `LLM` `Education` | **1.7k+ ⭐** |
+| [**rag-params-finder**](https://github.com/neomatrix369/rag-params-finder) | RAG parameter sweep — embeddings × chunking × retrieval before you build. [SIE ecosystem →](https://neomatrix369.github.io/pages/projects.html#sie) `RAG` `Evaluation` `GenAI tooling` | **22 ⭐ · 4 forks** |
+| [**playgroup_202602_docextract**](https://github.com/neomatrix369/playgroup_202602_docextract) | LLM document-extraction benchmark — 122 scored runs across OpenRouter, Doubleword, V7 Go. **[Hosted playground →](https://neomatrix369.github.io/demos/playgroup-202602-docextract/)** `LLM` `Evaluation` `Benchmark` | **Python · HTML** |
+| [**falsifybench**](https://github.com/neomatrix369/falsifybench) | Adversarial falsification benchmark for science & engineering agents (`evidence → baseline → falsification check → guarded verdict`) `Evaluation` `Benchmark` `Agents` | **TypeScript** |
+| [**HuggingFace Datasets**](https://huggingface.co/neomatrix369/datasets) | 16 evaluation datasets · [Laguna hackathon](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments) contributions `Dataset` `Evaluation` `LLM` | **Active** |
+| [**sie**](https://github.com/neomatrix369/sie) | Fork of [Superlinked's](https://github.com/superlinked/sie) open-source inference server and cluster — my RAG-parameter work builds on it `GenAI tooling` `RAG` | **Fork · Python** |
 
 ### 2026 hackathon builds 🏁
 
@@ -49,15 +49,15 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 
 | Build | What it does | Event |
 |---|---|---|
-| [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | Self-improving multi-agent research pipeline (Gemini + Mem0 MCP), built in 150 minutes | **Winner, Track 1** · UK AI Agent Lab (Imperial × Google DeepMind) |
+| [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | Self-improving multi-agent research pipeline (Gemini + Mem0 MCP), built in 150 minutes `Agents` `Multi-agent` `MCP` `Hackathon` | **Winner, Track 1** · UK AI Agent Lab (Imperial × Google DeepMind) |
 | **Agent vs Wall Street** | Trading-agent entry (with Devansh Karia & Jack Marshall). [Post ↗](https://lnkd.in/p/emeGxSe4) | **2nd Accuracy · Winner Social Media Track** · AI Tinkerers London |
-| [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I took part in their post-training competition (1,540 submissions, 24 tracks). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) | White Circle Halo Competition |
-| [**digital-twins**](https://github.com/neomatrix369/digital-twins) | Camera-driven policy for a UR12e robot arm in MuJoCo (scripted skills + SmolVLA track). [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Models ↗](https://huggingface.co/digital-twins-rc) | Reality Check robotics hackathon |
+| [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I took part in their post-training competition (1,540 submissions, 24 tracks). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) `LLM` `Fine-tuning` `Evaluation` `Hackathon` | White Circle Halo Competition |
+| [**digital-twins**](https://github.com/neomatrix369/digital-twins) | Camera-driven policy for a UR12e robot arm in MuJoCo (scripted skills + SmolVLA track). [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Models ↗](https://huggingface.co/digital-twins-rc) `Robotics` `Simulation` `Hackathon` | Reality Check robotics hackathon |
 | **py-bug-trace** | 29-model Python bug-tracing sweep; Laguna-XS.2 inverted difficulty. [Explorer ↗](https://neomatrix369.github.io/demos/laguna-py-bug-trace/?view=explorer.html) · [Post ↗](https://lnkd.in/p/e8ernHbX) | Poolside Research Hackathon (team Toolside) |
 | **micro1 eval** | Do frontier models trust a stale source over a legitimate one? 6 models, 16 trap/twin tasks. [Video ↗](https://youtu.be/kneWQVwt1N0) · [Event ↗](https://www.hackerrank.com/event/micro1-eval-hackathon) | micro1 Eval Hackathon |
-| [**campus-explorer-devday-2026**](https://github.com/neomatrix369/campus-explorer-devday-2026) | Schematic 3D study-space finder across 7 London campuses — ask, inspect, verify. [70s demo ↗](https://github.com/neomatrix369/campus-explorer-devday-2026/releases/tag/v0.1.0) | DevDay Exchange London |
-| [**japanese-work-life-balancer**](https://github.com/neomatrix369/japanese-work-life-balancer) | Timefold weekly planner that treats overwork (karoshi) as a hard constraint; React dashboard + MCP server for Claude | Hack for Humanity London |
-| [**campus-explorer-3d-fx**](https://github.com/neomatrix369/campus-explorer-3d-fx) | 3D campus explorer, Gemini-powered | Halloween Gemini Hackathon London |
+| [**campus-explorer-devday-2026**](https://github.com/neomatrix369/campus-explorer-devday-2026) | Schematic 3D study-space finder across 7 London campuses — ask, inspect, verify. [70s demo ↗](https://github.com/neomatrix369/campus-explorer-devday-2026/releases/tag/v0.1.0) `LLM` `Frontend` `Hackathon` | DevDay Exchange London |
+| [**japanese-work-life-balancer**](https://github.com/neomatrix369/japanese-work-life-balancer) | Timefold weekly planner that treats overwork (karoshi) as a hard constraint; React dashboard + MCP server for Claude `Planning` `MCP` `Hackathon` | Hack for Humanity London |
+| [**campus-explorer-3d-fx**](https://github.com/neomatrix369/campus-explorer-3d-fx) | 3D campus explorer, Gemini-powered `Gemini` `Frontend` `Hackathon` | Halloween Gemini Hackathon London |
 
 <details>
 <summary><strong>More flagship & learning projects ↓</strong></summary>
@@ -66,11 +66,11 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 
 | Project | What it does | Impact |
 |---|---|---|
-| [**tessl-carnival**](https://github.com/neomatrix369/tessl-carnival) | Fork of [Tessl's](https://github.com/tesslio/tessl-carnival) workshop starter: label an issue and an agent ships a new browser game ("Build your own software factory with context"). [Live ↗](https://neomatrix369.github.io/tessl-carnival/#/) | **Fork · Workshop** |
-| [**nlp_profiler**](https://github.com/neomatrix369/nlp_profiler) | `pandas.describe()` for text — 30+ NLP features from a DataFrame | **244 ⭐** |
-| [**AIE7-Demo-Day-Project** (RagCheck)](https://github.com/neomatrix369/AIE7-Demo-Day-Project) | Proactive RAG corpus quality assessment before deployment | **12 ⭐** |
-| [**pre-rag-explorer-dashboard**](https://github.com/neomatrix369/pre-rag-explorer-dashboard) | Pre-RAG prototype — parsing, chunking, embeddings, hybrid search in-browser | **6 ⭐ · 3 forks** |
-| [**microgpt-experiments**](https://github.com/neomatrix369/microgpt-experiments) | Stdlib-only character GPT — head ablation, benchmarking framework | **Python · stdlib** |
+| [**tessl-carnival**](https://github.com/neomatrix369/tessl-carnival) | Fork of [Tessl's](https://github.com/tesslio/tessl-carnival) workshop starter: label an issue and an agent ships a new browser game ("Build your own software factory with context"). [Live ↗](https://neomatrix369.github.io/tessl-carnival/#/) `Agents` `GenAI tooling` `Workshop` | **Fork · Workshop** |
+| [**nlp_profiler**](https://github.com/neomatrix369/nlp_profiler) | `pandas.describe()` for text — 30+ NLP features from a DataFrame `NLP` `GenAI tooling` | **244 ⭐** |
+| [**AIE7-Demo-Day-Project** (RagCheck)](https://github.com/neomatrix369/AIE7-Demo-Day-Project) | Proactive RAG corpus quality assessment before deployment `RAG` `Evaluation` | **12 ⭐** |
+| [**pre-rag-explorer-dashboard**](https://github.com/neomatrix369/pre-rag-explorer-dashboard) | Pre-RAG prototype — parsing, chunking, embeddings, hybrid search in-browser `RAG` `Evaluation` `GenAI tooling` | **6 ⭐ · 3 forks** |
+| [**microgpt-experiments**](https://github.com/neomatrix369/microgpt-experiments) | Stdlib-only character GPT — head ablation, benchmarking framework `LLM` `From scratch` | **Python · stdlib** |
 | [**nanoGPT_playgroup_202602**](https://github.com/neomatrix369/nanoGPT_playgroup_202602) | nanoGPT lab — scaling laws, transformer sizing, systematic benchmarking | **236 commits** |
 
 </details>
