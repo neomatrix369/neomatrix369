@@ -7,7 +7,7 @@
 [![Twitter](https://img.shields.io/badge/Twitter-theNeomatrix369-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](http://twitter.com/theNeomatrix369/)
 [![Mastodon](https://img.shields.io/badge/Mastodon-neomatrix369-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.online/@neomatrix369)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mani--sarkar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mani-sarkar/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-4×%20Expert-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/neomatrix369)
+[![Kaggle](https://img.shields.io/badge/Kaggle-4%C3%97%20Expert-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/neomatrix369)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-neomatrix369-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/neomatrix369)
 [![Medium](https://img.shields.io/badge/Medium-@neomatrix369-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@neomatrix369)
 [![Blog](https://img.shields.io/badge/Blog-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://neomatrix369.wordpress.com/)
@@ -35,13 +35,13 @@ Lead software, data & ML engineer, mentor, and community builder — building in
 | Project | What it does | Impact |
 |---|---|---|
 | [**agentvetter**](https://github.com/neomatrix369/agentvetter) | Sandboxed security scanning for AI skills and MCP servers — heatmap dashboard, fail-closed agent guard. **[Hosted dashboard →](https://neomatrix369.github.io/demos/agentvetter-dashboard/)** | **16 ⭐ · Python · TypeScript** |
-| [**playgroup_202602_docextract**](https://github.com/neomatrix369/playgroup_202602_docextract) | LLM document-extraction benchmark — 122 scored runs across OpenRouter, Doubleword, V7 Go. **[Hosted playground →](https://neomatrix369.github.io/demos/playgroup-202602-docextract/)** | **Python · HTML** |
-| [**rag-params-finder**](https://github.com/neomatrix369/rag-params-finder) | RAG parameter sweep — embeddings × chunking × retrieval before you build. [SIE ecosystem →](https://neomatrix369.github.io/pages/projects.html#sie) | **22 ⭐ · 4 forks** |
-| [**sie**](https://github.com/neomatrix369/sie) | Fork of [Superlinked's](https://github.com/superlinked/sie) open-source inference server and cluster — my RAG-parameter work builds on it | **Fork · Python** |
 | [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | **Winner (Track 1) · UK AI Agent Lab (Imperial × Google DeepMind)** — self-improving multi-agent research pipeline using Gemini & Mem0 MCP | **TypeScript** |
+| [**awesome-ai-ml-dl**](https://github.com/neomatrix369/awesome-ai-ml-dl) | Curated AI/ML/DL study notes and resources | **1.7k+ ⭐** |
+| [**rag-params-finder**](https://github.com/neomatrix369/rag-params-finder) | RAG parameter sweep — embeddings × chunking × retrieval before you build. [SIE ecosystem →](https://neomatrix369.github.io/pages/projects.html#sie) | **22 ⭐ · 4 forks** |
+| [**playgroup_202602_docextract**](https://github.com/neomatrix369/playgroup_202602_docextract) | LLM document-extraction benchmark — 122 scored runs across OpenRouter, Doubleword, V7 Go. **[Hosted playground →](https://neomatrix369.github.io/demos/playgroup-202602-docextract/)** | **Python · HTML** |
 | [**falsifybench**](https://github.com/neomatrix369/falsifybench) | Adversarial falsification benchmark for science & engineering agents (`evidence → baseline → falsification check → guarded verdict`) | **TypeScript** |
 | [**HuggingFace Datasets**](https://huggingface.co/neomatrix369/datasets) | 16 evaluation datasets · [Laguna hackathon](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments) contributions | **Active** |
-| [**awesome-ai-ml-dl**](https://github.com/neomatrix369/awesome-ai-ml-dl) | Curated AI/ML/DL study notes and resources | **1.7k+ ⭐** |
+| [**sie**](https://github.com/neomatrix369/sie) | Fork of [Superlinked's](https://github.com/superlinked/sie) open-source inference server and cluster — my RAG-parameter work builds on it | **Fork · Python** |
 
 ### 2026 hackathon builds 🏁
 
@@ -49,11 +49,11 @@ Built under time pressure, shipped with demos and write-ups.
 
 | Build | What it does | Event |
 |---|---|---|
+| [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I took part in their post-training competition (1,540 submissions, 24 tracks). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) | White Circle Halo Competition |
+| [**digital-twins**](https://github.com/neomatrix369/digital-twins) | Camera-driven policy for a UR12e robot arm in MuJoCo (scripted skills + SmolVLA track). [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Models ↗](https://huggingface.co/digital-twins-rc) | Reality Check robotics hackathon |
 | [**campus-explorer-devday-2026**](https://github.com/neomatrix369/campus-explorer-devday-2026) | Schematic 3D study-space finder across 7 London campuses — ask, inspect, verify. [70s demo ↗](https://github.com/neomatrix369/campus-explorer-devday-2026/releases/tag/v0.1.0) | DevDay Exchange London |
 | [**japanese-work-life-balancer**](https://github.com/neomatrix369/japanese-work-life-balancer) | Timefold weekly planner that treats overwork (karoshi) as a hard constraint; React dashboard + MCP server for Claude | Hack for Humanity London |
 | [**campus-explorer-3d-fx**](https://github.com/neomatrix369/campus-explorer-3d-fx) | 3D campus explorer, Gemini-powered | Halloween Gemini Hackathon London |
-| [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I took part in their post-training competition (1,540 submissions, 24 tracks). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) | White Circle Halo Competition |
-| [**digital-twins**](https://github.com/neomatrix369/digital-twins) | Camera-driven policy for a UR12e robot arm in MuJoCo (scripted skills + SmolVLA track). [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Models ↗](https://huggingface.co/digital-twins-rc) | Reality Check robotics hackathon |
 
 <details>
 <summary><strong>More flagship & learning projects ↓</strong></summary>
@@ -62,11 +62,11 @@ Built under time pressure, shipped with demos and write-ups.
 
 | Project | What it does | Impact |
 |---|---|---|
-| [**pre-rag-explorer-dashboard**](https://github.com/neomatrix369/pre-rag-explorer-dashboard) | Pre-RAG prototype — parsing, chunking, embeddings, hybrid search in-browser | **6 ⭐ · 3 forks** |
+| [**nlp_profiler**](https://github.com/neomatrix369/nlp_profiler) | `pandas.describe()` for text — 30+ NLP features from a DataFrame | **244 ⭐** |
 | [**AIE7-Demo-Day-Project** (RagCheck)](https://github.com/neomatrix369/AIE7-Demo-Day-Project) | Proactive RAG corpus quality assessment before deployment | **12 ⭐** |
+| [**pre-rag-explorer-dashboard**](https://github.com/neomatrix369/pre-rag-explorer-dashboard) | Pre-RAG prototype — parsing, chunking, embeddings, hybrid search in-browser | **6 ⭐ · 3 forks** |
 | [**microgpt-experiments**](https://github.com/neomatrix369/microgpt-experiments) | Stdlib-only character GPT — head ablation, benchmarking framework | **Python · stdlib** |
 | [**nanoGPT_playgroup_202602**](https://github.com/neomatrix369/nanoGPT_playgroup_202602) | nanoGPT lab — scaling laws, transformer sizing, systematic benchmarking | **236 commits** |
-| [**nlp_profiler**](https://github.com/neomatrix369/nlp_profiler) | `pandas.describe()` for text — 30+ NLP features from a DataFrame | **244 ⭐** |
 
 </details>
 
@@ -169,9 +169,9 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 
 <br/>
 
-Mentored across **[KaggleX BIPOC](https://www.kaggle.com/kagglex-bipoc-mentorship-program)** cohorts (2022–2025) and [AIMakerspace](https://aimakerspace.io/) Engineering bootcamp.
+Mentored across **[KaggleX BIPOC](https://www.linkedin.com/posts/kaggle_kagglex-bipoc-mentorship-program-activity-6985343461356879872-p7xY)** cohorts (2022–2025) and [AIMakerspace](https://aimakerspace.io/) Engineering bootcamp.
 
-I've mentored participants across multiple **[KaggleX BIPOC Mentorship](https://www.kaggle.com/kagglex-bipoc-mentorship-program)** cohorts (**2022–2025**), starting with **December 2022 – March 2023**. Outcomes and feedback are on [LinkedIn](https://www.linkedin.com/in/mani-sarkar/) and [Twitter](http://twitter.com/theNeomatrix369/).
+I've mentored participants across multiple **[KaggleX BIPOC Mentorship](https://www.linkedin.com/posts/kaggle_kagglex-bipoc-mentorship-program-activity-6985343461356879872-p7xY)** cohorts (**2022–2025**), starting with **December 2022 – March 2023**. Outcomes and feedback are on [LinkedIn](https://www.linkedin.com/in/mani-sarkar/) and [Twitter](http://twitter.com/theNeomatrix369/).
 
 Also a peer supporter for [AIMakerspace](https://aimakerspace.io/) Engineering bootcamp and onramp courses.
 
