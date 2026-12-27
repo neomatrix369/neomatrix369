@@ -66,6 +66,7 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 
 | Project | What it does | Impact |
 |---|---|---|
+| [**tessl-carnival**](https://github.com/neomatrix369/tessl-carnival) | Fork of [Tessl's](https://github.com/tesslio/tessl-carnival) workshop starter: label an issue and an agent ships a new browser game ("Build your own software factory with context"). [Live ↗](https://neomatrix369.github.io/tessl-carnival/#/) · [Post ↗](https://x.com/theNeomatrix369/status/2133660718624821729) | **Fork · Workshop** |
 | [**nlp_profiler**](https://github.com/neomatrix369/nlp_profiler) | `pandas.describe()` for text — 30+ NLP features from a DataFrame | **244 ⭐** |
 | [**AIE7-Demo-Day-Project** (RagCheck)](https://github.com/neomatrix369/AIE7-Demo-Day-Project) | Proactive RAG corpus quality assessment before deployment | **12 ⭐** |
 | [**pre-rag-explorer-dashboard**](https://github.com/neomatrix369/pre-rag-explorer-dashboard) | Pre-RAG prototype — parsing, chunking, embeddings, hybrid search in-browser | **6 ⭐ · 3 forks** |
@@ -109,6 +110,7 @@ Interactive pages on **[neomatrix369.github.io](https://neomatrix369.github.io/)
 | **py-bug-trace sweep** (Poolside Laguna) | [Explorer](https://neomatrix369.github.io/demos/laguna-py-bug-trace/?view=explorer.html) · [Reports](https://neomatrix369.github.io/demos/laguna-py-bug-trace/) |
 | **Learning hubs** — guided pages for tools I use | [AgentVetter](https://neomatrix369.github.io/demos/agentvetter-learning-hub/) · [Superlinked SIE](https://neomatrix369.github.io/demos/superlinked-sie-learning-hub/) · [Doubleword](https://neomatrix369.github.io/demos/doubleword-learning-hub/) · [Modal](https://neomatrix369.github.io/demos/modal-learning-hub/) |
 | **Hackathon write-ups** | [Reality Check field report](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Halo ft-mistral write-up](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [CampusExplorer demo](https://github.com/neomatrix369/campus-explorer-devday-2026/releases/tag/v0.1.0) |
+| **Tessl Carnival** — software-factory workshop game | [Play my build](https://neomatrix369.github.io/tessl-carnival/#/) · [Post on X](https://x.com/theNeomatrix369/status/2133660718624821729) |
 | **Claude Code concept map** | [Interactive map](https://neomatrix369.github.io/demos/claude-code-concept-map.html) |
 
 <details>
