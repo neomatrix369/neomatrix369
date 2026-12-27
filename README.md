@@ -86,6 +86,7 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 | [**refactoring-developer-habits**](https://github.com/neomatrix369/refactoring-developer-habits) | Community TDD manifesto — SoCraTes UK 2013 | **141 ⭐** |
 | [**chatbot-conversations**](https://github.com/neomatrix369/chatbot-conversations) | Multi-chatbot conversation system (Eliza + NLP + GraalVM / Helidon / Quarkus / Flask) | **37 ⭐ · Java & Python** |
 | [**learning-path-index**](https://github.com/neomatrix369/learning-path-index) | Structured learning path index — data and assets | **19 ⭐** |
+| [**java-10-and-beyond**](https://github.com/neomatrix369/java-10-and-beyond) | Examples and exercises for Java 10+ language features | **19 ⭐ · Java** |
 | [**RESTAPIUnifier**](https://github.com/neomatrix369/RESTAPIUnifier) | Unified interface across REST API formats | **8 ⭐ · Java** |
 | [**better-nlp**](http://bit.ly/better-nlp-launch) | Accessible NLP library | Open source |
 | [**Kaggle: Normalising a distribution**](https://www.kaggle.com/neomatrix369/normalising-a-distribution) | Research kernel — statistical theory and practice | Peer reviewed |
@@ -127,7 +128,7 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 | **Win** | **Agent vs Wall Street** (AI Tinkerers London) — 2nd Accuracy Track · Winner Social Media Track (with Devansh Karia & Jack Marshall) | [Post ↗](https://lnkd.in/p/emeGxSe4) |
 | **Results** | **Poolside Research Hackathon** · py-bug-trace (team Toolside) — 29-model sweep; Laguna-XS.2 inverted difficulty | [Post ↗](https://lnkd.in/p/e8ernHbX) |
 | **Entry** | **micro1 Eval Hackathon** (Oct 30 – Nov 9, 2026, $10k prize pool) — eval of whether frontier models trust a stale source over a legitimate one when triaging security-scanner findings (6 models, 16 trap/twin tasks, deterministic grader) | [Video ↗](https://youtu.be/kneWQVwt1N0) · [Event ↗](https://www.hackerrank.com/event/micro1-eval-hackathon) · [micro1 on LinkedIn ↗](https://www.linkedin.com/posts/micro1_on-october-30th-were-kicking-off-the-micro1-activity-7515609978750279681-Hw15) · [micro1 on X ↗](https://x.com/micro1_ai/status/2109844618003288116) |
-| **Entry** | **White Circle Halo Competition** (Dec 2026) — `ft-mistral` track, team lead | [Write-up ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) |
+| **Entry** | **White Circle Halo Competition** (Nov–Dec 2026) — `ft-mistral` track, team lead | [Write-up ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) |
 | **Entry** | **Reality Check** (AI Engine robotics hackathon, London) — UR12e arm policy in MuJoCo | [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Repo ↗](https://github.com/neomatrix369/digital-twins) |
 | **Results** | **Playgroup** · UK Charity Doc Extract — multi-provider LLM extraction leaderboard & write-up | [Post ↗](https://www.linkedin.com/feed/update/urn:li:share:7498176346951426048/) |
 
@@ -166,10 +167,10 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 |---|---|---|
 | 🏆 **Winner — Track 1** | UK AI Agent Lab (Imperial × Google DeepMind) | [Repo ↗](https://github.com/neomatrix369/self-improving-teams) · [LinkedIn ↗](https://lnkd.in/p/e93UGCsW) |
 | 🥈 **2nd Accuracy** · 🏆 **Social Media Winner** | Agent vs Wall Street (AI Tinkerers) | [LinkedIn ↗](https://lnkd.in/p/emeGxSe4) |
-| 🥇 **Top 12%** | [Liverpool Ion Switching](https://www.kaggle.com/c/liverpool-ion-switching) | [tweet ↗](https://mobile.twitter.com/theNeomatrix369/status/1265411110473252866) |
+| 📊 **Top 12%** | [Liverpool Ion Switching](https://www.kaggle.com/c/liverpool-ion-switching) | [tweet ↗](https://mobile.twitter.com/theNeomatrix369/status/1265411110473252866) |
 | 🏆 **Team Champion** | London Kaggle ML Challenger Day | [tweet ↗](https://twitter.com/theNeomatrix369/status/1229832263514365952) |
 | 🥇 **Top 6 of 50+** | 2019 Kaggle Utility Script Competition | [tweet ↗](https://twitter.com/kaggle/status/1186429624437182465) |
-| 🥈 **5th of 2,255** | SoftBank Forex Algorithm Competition 2019/20 | [tweet ↗](https://twitter.com/theNeomatrix369/status/1214601525856747520) |
+| 🎯 **5th of 2,255** | SoftBank Forex Algorithm Competition 2019/20 | [tweet ↗](https://twitter.com/theNeomatrix369/status/1214601525856747520) |
 | 🏅 **Consolation Prize** | Pivigo Data Science Hackathon | [tweet ↗](https://twitter.com/theNeomatrix369/status/1198353416025714694) |
 
 </details>
@@ -178,8 +179,6 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 <summary><strong>Mentoring & community impact ↓</strong></summary>
 
 <br/>
-
-Mentored across **[KaggleX BIPOC](https://www.linkedin.com/posts/kaggle_kagglex-bipoc-mentorship-program-activity-6985343461356879872-p7xY)** cohorts (2022–2025) and [AIMakerspace](https://aimakerspace.io/) Engineering bootcamp.
 
 I've mentored participants across multiple **[KaggleX BIPOC Mentorship](https://www.linkedin.com/posts/kaggle_kagglex-bipoc-mentorship-program-activity-6985343461356879872-p7xY)** cohorts (**2022–2025**), starting with **December 2022 – March 2023**. Outcomes and feedback are on [LinkedIn](https://www.linkedin.com/in/mani-sarkar/) and [Twitter](http://twitter.com/theNeomatrix369/).
 
