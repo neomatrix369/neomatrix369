@@ -34,14 +34,25 @@ Lead software, data & ML engineer, mentor, and community builder — building in
 
 | Project | What it does | Impact |
 |---|---|---|
-| [**agentvetter**](https://github.com/neomatrix369/agentvetter) | Sandboxed security scanning for AI skills and MCP servers — heatmap dashboard, fail-closed agent guard. **[Hosted dashboard →](https://neomatrix369.github.io/demos/agentvetter-dashboard/)** | **Python · TypeScript** |
+| [**agentvetter**](https://github.com/neomatrix369/agentvetter) | Sandboxed security scanning for AI skills and MCP servers — heatmap dashboard, fail-closed agent guard. **[Hosted dashboard →](https://neomatrix369.github.io/demos/agentvetter-dashboard/)** | **16 ⭐ · Python · TypeScript** |
 | [**playgroup_202602_docextract**](https://github.com/neomatrix369/playgroup_202602_docextract) | LLM document-extraction benchmark — 122 scored runs across OpenRouter, Doubleword, V7 Go. **[Hosted playground →](https://neomatrix369.github.io/demos/playgroup-202602-docextract/)** | **Python · HTML** |
-| [**rag-params-finder**](https://github.com/neomatrix369/rag-params-finder) | RAG parameter sweep — embeddings × chunking × retrieval before you build. [SIE ecosystem →](https://neomatrix369.github.io/pages/projects.html#sie) | **19 ⭐ · 4 forks** |
-| [**sie**](https://github.com/neomatrix369/sie) | Superlinked Inference Engine — open-source inference cluster for agent workloads | **Python** |
+| [**rag-params-finder**](https://github.com/neomatrix369/rag-params-finder) | RAG parameter sweep — embeddings × chunking × retrieval before you build. [SIE ecosystem →](https://neomatrix369.github.io/pages/projects.html#sie) | **22 ⭐ · 4 forks** |
+| [**sie**](https://github.com/neomatrix369/sie) | Fork of [Superlinked's](https://github.com/superlinked/sie) open-source inference server and cluster — my RAG-parameter work builds on it | **Fork · Python** |
 | [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | **Winner (Track 1) · UK AI Agent Lab (Imperial × Google DeepMind)** — self-improving multi-agent research pipeline using Gemini & Mem0 MCP | **TypeScript** |
 | [**falsifybench**](https://github.com/neomatrix369/falsifybench) | Adversarial falsification benchmark for science & engineering agents (`evidence → baseline → falsification check → guarded verdict`) | **TypeScript** |
 | [**HuggingFace Datasets**](https://huggingface.co/neomatrix369/datasets) | 16 evaluation datasets · [Laguna hackathon](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments) contributions | **Active** |
 | [**awesome-ai-ml-dl**](https://github.com/neomatrix369/awesome-ai-ml-dl) | Curated AI/ML/DL study notes and resources | **1.7k+ ⭐** |
+
+### 2026 hackathon builds 🏁
+
+Built under time pressure, shipped with demos and write-ups.
+
+| Build | What it does | Event |
+|---|---|---|
+| [**campus-explorer-devday-2026**](https://github.com/neomatrix369/campus-explorer-devday-2026) | Schematic 3D study-space finder across 7 London campuses — ask, inspect, verify. [70s demo ↗](https://github.com/neomatrix369/campus-explorer-devday-2026/releases/tag/v0.1.0) | DevDay Exchange London |
+| [**japanese-work-life-balancer**](https://github.com/neomatrix369/japanese-work-life-balancer) | Timefold weekly planner that treats overwork (karoshi) as a hard constraint; React dashboard + MCP server for Claude | Hack for Humanity London |
+| [**campus-explorer-3d-fx**](https://github.com/neomatrix369/campus-explorer-3d-fx) | 3D campus explorer, Gemini-powered | Halloween Gemini Hackathon London |
+| [**digital-twins**](https://github.com/neomatrix369/digital-twins) | Camera-driven policy for a UR12e robot arm in MuJoCo (scripted skills + SmolVLA track) | Reality Check robotics hackathon |
 
 <details>
 <summary><strong>More flagship & learning projects ↓</strong></summary>
@@ -65,10 +76,10 @@ Lead software, data & ML engineer, mentor, and community builder — building in
 
 | Project | What it does | Impact |
 |---|---|---|
-| [**awesome-graal**](https://github.com/neomatrix369/awesome-graal) | GraalVM, Truffle, and polyglot JVM resource hub | **369 ⭐** |
+| [**awesome-graal**](https://github.com/neomatrix369/awesome-graal) | GraalVM, Truffle, and polyglot JVM resource hub | **368 ⭐** |
 | [**refactoring-developer-habits**](https://github.com/neomatrix369/refactoring-developer-habits) | Community TDD manifesto — SoCraTes UK 2013 | **141 ⭐** |
 | [**chatbot-conversations**](https://github.com/neomatrix369/chatbot-conversations) | Multi-chatbot conversation system (Eliza + NLP + GraalVM / Helidon / Quarkus / Flask) | **37 ⭐ · Java & Python** |
-| [**learning-path-index**](https://github.com/neomatrix369/learning-path-index) | Structured learning path index — data and assets | **18 ⭐** |
+| [**learning-path-index**](https://github.com/neomatrix369/learning-path-index) | Structured learning path index — data and assets | **19 ⭐** |
 | [**RESTAPIUnifier**](https://github.com/neomatrix369/RESTAPIUnifier) | Unified interface across REST API formats | **8 ⭐ · Java** |
 | [**better-nlp**](http://bit.ly/better-nlp-launch) | Accessible NLP library | Open source |
 | [**Kaggle: Normalising a distribution**](https://www.kaggle.com/neomatrix369/normalising-a-distribution) | Research kernel — statistical theory and practice | Peer reviewed |
@@ -91,6 +102,7 @@ Interactive pages on **[neomatrix369.github.io](https://neomatrix369.github.io/)
 | **Doubleword extraction guide** | [Video walkthrough](https://neomatrix369.github.io/demos/playgroup-202602-docextract/extractor-all-doubleword.html) |
 | **AgentVetter dashboard** | [Open dashboard](https://neomatrix369.github.io/demos/agentvetter-dashboard/) |
 | **py-bug-trace sweep** (Poolside Laguna) | [Explorer](https://neomatrix369.github.io/demos/laguna-py-bug-trace/?view=explorer.html) · [Reports](https://neomatrix369.github.io/demos/laguna-py-bug-trace/) |
+| **Learning hubs** — guided pages for tools I use | [AgentVetter](https://neomatrix369.github.io/demos/agentvetter-learning-hub/) · [Superlinked SIE](https://neomatrix369.github.io/demos/superlinked-sie-learning-hub/) · [Doubleword](https://neomatrix369.github.io/demos/doubleword-learning-hub/) · [Modal](https://neomatrix369.github.io/demos/modal-learning-hub/) |
 | **Claude Code concept map** | [Interactive map](https://neomatrix369.github.io/demos/claude-code-concept-map.html) |
 
 <details>
