@@ -166,10 +166,10 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 |---|---|---|
 | 🏆 **Winner — Track 1** | UK AI Agent Lab (Imperial × Google DeepMind) | [Repo ↗](https://github.com/neomatrix369/self-improving-teams) · [LinkedIn ↗](https://lnkd.in/p/e93UGCsW) |
 | 🥈 **2nd Accuracy** · 🏆 **Social Media Winner** | Agent vs Wall Street (AI Tinkerers) | [LinkedIn ↗](https://lnkd.in/p/emeGxSe4) |
-| 🥇 **Top 12%** | [Liverpool Ion Switching](https://www.kaggle.com/c/liverpool-ion-switching) | [tweet ↗](https://mobile.twitter.com/theNeomatrix369/status/1265411110473252866) |
+| 📊 **Top 12%** | [Liverpool Ion Switching](https://www.kaggle.com/c/liverpool-ion-switching) | [tweet ↗](https://mobile.twitter.com/theNeomatrix369/status/1265411110473252866) |
 | 🏆 **Team Champion** | London Kaggle ML Challenger Day | [tweet ↗](https://twitter.com/theNeomatrix369/status/1229832263514365952) |
 | 🥇 **Top 6 of 50+** | 2019 Kaggle Utility Script Competition | [tweet ↗](https://twitter.com/kaggle/status/1186429624437182465) |
-| 🥈 **5th of 2,255** | SoftBank Forex Algorithm Competition 2019/20 | [tweet ↗](https://twitter.com/theNeomatrix369/status/1214601525856747520) |
+| 🎯 **5th of 2,255** | SoftBank Forex Algorithm Competition 2019/20 | [tweet ↗](https://twitter.com/theNeomatrix369/status/1214601525856747520) |
 | 🏅 **Consolation Prize** | Pivigo Data Science Hackathon | [tweet ↗](https://twitter.com/theNeomatrix369/status/1198353416025714694) |
 
 </details>
