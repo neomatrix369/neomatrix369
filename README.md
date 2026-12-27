@@ -45,12 +45,16 @@ Lead software, data & ML engineer, mentor, and community builder — building in
 
 ### 2026 hackathon builds 🏁
 
-Built under time pressure, shipped with demos and write-ups.
+Built under time pressure, shipped with demos and write-ups. Private-repo entries link their public write-ups instead.
 
 | Build | What it does | Event |
 |---|---|---|
+| [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | Self-improving multi-agent research pipeline (Gemini + Mem0 MCP), built in 150 minutes | **Winner, Track 1** · UK AI Agent Lab (Imperial × Google DeepMind) |
+| **Agent vs Wall Street** | Trading-agent entry (with Devansh Karia & Jack Marshall). [Post ↗](https://lnkd.in/p/emeGxSe4) | **2nd Accuracy · Winner Social Media Track** · AI Tinkerers London |
 | [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I took part in their post-training competition (1,540 submissions, 24 tracks). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) | White Circle Halo Competition |
 | [**digital-twins**](https://github.com/neomatrix369/digital-twins) | Camera-driven policy for a UR12e robot arm in MuJoCo (scripted skills + SmolVLA track). [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Models ↗](https://huggingface.co/digital-twins-rc) | Reality Check robotics hackathon |
+| **py-bug-trace** | 29-model Python bug-tracing sweep; Laguna-XS.2 inverted difficulty. [Explorer ↗](https://neomatrix369.github.io/demos/laguna-py-bug-trace/?view=explorer.html) · [Post ↗](https://lnkd.in/p/e8ernHbX) | Poolside Research Hackathon (team Toolside) |
+| **micro1 eval** | Do frontier models trust a stale source over a legitimate one? 6 models, 16 trap/twin tasks. [Video ↗](https://youtu.be/kneWQVwt1N0) · [Event ↗](https://www.hackerrank.com/event/micro1-eval-hackathon) | micro1 Eval Hackathon |
 | [**campus-explorer-devday-2026**](https://github.com/neomatrix369/campus-explorer-devday-2026) | Schematic 3D study-space finder across 7 London campuses — ask, inspect, verify. [70s demo ↗](https://github.com/neomatrix369/campus-explorer-devday-2026/releases/tag/v0.1.0) | DevDay Exchange London |
 | [**japanese-work-life-balancer**](https://github.com/neomatrix369/japanese-work-life-balancer) | Timefold weekly planner that treats overwork (karoshi) as a hard constraint; React dashboard + MCP server for Claude | Hack for Humanity London |
 | [**campus-explorer-3d-fx**](https://github.com/neomatrix369/campus-explorer-3d-fx) | 3D campus explorer, Gemini-powered | Halloween Gemini Hackathon London |
@@ -104,6 +108,7 @@ Interactive pages on **[neomatrix369.github.io](https://neomatrix369.github.io/)
 | **AgentVetter dashboard** | [Open dashboard](https://neomatrix369.github.io/demos/agentvetter-dashboard/) |
 | **py-bug-trace sweep** (Poolside Laguna) | [Explorer](https://neomatrix369.github.io/demos/laguna-py-bug-trace/?view=explorer.html) · [Reports](https://neomatrix369.github.io/demos/laguna-py-bug-trace/) |
 | **Learning hubs** — guided pages for tools I use | [AgentVetter](https://neomatrix369.github.io/demos/agentvetter-learning-hub/) · [Superlinked SIE](https://neomatrix369.github.io/demos/superlinked-sie-learning-hub/) · [Doubleword](https://neomatrix369.github.io/demos/doubleword-learning-hub/) · [Modal](https://neomatrix369.github.io/demos/modal-learning-hub/) |
+| **Hackathon write-ups** | [Reality Check field report](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Halo ft-mistral write-up](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [CampusExplorer demo](https://github.com/neomatrix369/campus-explorer-devday-2026/releases/tag/v0.1.0) |
 | **Claude Code concept map** | [Interactive map](https://neomatrix369.github.io/demos/claude-code-concept-map.html) |
 
 <details>
@@ -119,6 +124,8 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 | **Win** | **Agent vs Wall Street** (AI Tinkerers London) — 2nd Accuracy Track · Winner Social Media Track (with Devansh Karia & Jack Marshall) | [Post ↗](https://lnkd.in/p/emeGxSe4) |
 | **Results** | **Poolside Research Hackathon** · py-bug-trace (team Toolside) — 29-model sweep; Laguna-XS.2 inverted difficulty | [Post ↗](https://lnkd.in/p/e8ernHbX) |
 | **Entry** | **micro1 Eval Hackathon** (Oct 30 – Nov 9, 2026, $10k prize pool) — eval of whether frontier models trust a stale source over a legitimate one when triaging security-scanner findings (6 models, 16 trap/twin tasks, deterministic grader) | [Video ↗](https://youtu.be/kneWQVwt1N0) · [Event ↗](https://www.hackerrank.com/event/micro1-eval-hackathon) · [micro1 on LinkedIn ↗](https://www.linkedin.com/posts/micro1_on-october-30th-were-kicking-off-the-micro1-activity-7515609978750279681-Hw15) · [micro1 on X ↗](https://x.com/micro1_ai/status/2109844618003288116) |
+| **Entry** | **White Circle Halo Competition** (Dec 2026) — `ft-mistral` track, team lead | [Write-up ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) |
+| **Entry** | **Reality Check** (AI Engine robotics hackathon, London) — UR12e arm policy in MuJoCo | [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Repo ↗](https://github.com/neomatrix369/digital-twins) |
 | **Results** | **Playgroup** · UK Charity Doc Extract — multi-provider LLM extraction leaderboard & write-up | [Post ↗](https://www.linkedin.com/feed/update/urn:li:share:7498176346951426048/) |
 
 </details>
