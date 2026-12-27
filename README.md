@@ -86,6 +86,7 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 | [**refactoring-developer-habits**](https://github.com/neomatrix369/refactoring-developer-habits) | Community TDD manifesto — SoCraTes UK 2013 | **141 ⭐** |
 | [**chatbot-conversations**](https://github.com/neomatrix369/chatbot-conversations) | Multi-chatbot conversation system (Eliza + NLP + GraalVM / Helidon / Quarkus / Flask) | **37 ⭐ · Java & Python** |
 | [**learning-path-index**](https://github.com/neomatrix369/learning-path-index) | Structured learning path index — data and assets | **19 ⭐** |
+| [**java-10-and-beyond**](https://github.com/neomatrix369/java-10-and-beyond) | Examples and exercises for Java 10+ language features | **19 ⭐ · Java** |
 | [**RESTAPIUnifier**](https://github.com/neomatrix369/RESTAPIUnifier) | Unified interface across REST API formats | **8 ⭐ · Java** |
 | [**better-nlp**](http://bit.ly/better-nlp-launch) | Accessible NLP library | Open source |
 | [**Kaggle: Normalising a distribution**](https://www.kaggle.com/neomatrix369/normalising-a-distribution) | Research kernel — statistical theory and practice | Peer reviewed |
