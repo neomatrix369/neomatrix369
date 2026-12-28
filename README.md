@@ -4,6 +4,7 @@
 
 **`🤖 Certified AI Engineer · 🧪 Evals · 📏 Benchmarking · 🎯 Post-training · 🔁 RL · 🏆 4× Kaggle Expert · 💬 Speaker · Open Source Advocate · Software Craftsperson · ☕ Java Champion`**
 
+[![Live Builds](https://img.shields.io/badge/Live_Builds_%26_Benchmarks-neomatrix369.github.io-c4a574?style=flat-square&logo=githubpages&logoColor=white)](https://neomatrix369.github.io/)
 [![Twitter](https://img.shields.io/badge/Twitter-theNeomatrix369-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](http://twitter.com/theNeomatrix369/)
 [![Mastodon](https://img.shields.io/badge/Mastodon-neomatrix369-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.online/@neomatrix369)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mani--sarkar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mani-sarkar/)
@@ -13,7 +14,6 @@
 [![Blog](https://img.shields.io/badge/Blog-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://neomatrix369.wordpress.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/user/neomatrix369/)
 [![SlideShare](https://img.shields.io/badge/SlideShare-Talks-0077B5?style=flat-square&logo=slideshare&logoColor=white)](https://www.slideshare.net/neomatrix369/)
-[![Live Builds](https://img.shields.io/badge/Live_Builds-neomatrix369.github.io-c4a574?style=flat-square&logo=githubpages&logoColor=white)](https://neomatrix369.github.io/)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=neomatrix369&style=flat-square&color=brightgreen)](https://github.com/neomatrix369)
 
