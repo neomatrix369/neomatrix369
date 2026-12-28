@@ -2,7 +2,7 @@
 
 # Mani Sarkar
 
-**`🤖 Certified AI Engineer · 🏆 4× Kaggle Expert · 💬 Speaker · Open Source Advocate · Software Craftsperson · ☕ Java Champion`**
+**`🤖 Certified AI Engineer · 🧪 Evals · 📏 Benchmarking · 🎯 Post-training · 🏆 4× Kaggle Expert · 💬 Speaker · Open Source Advocate · Software Craftsperson · ☕ Java Champion`**
 
 [![Twitter](https://img.shields.io/badge/Twitter-theNeomatrix369-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](http://twitter.com/theNeomatrix369/)
 [![Mastodon](https://img.shields.io/badge/Mastodon-neomatrix369-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.online/@neomatrix369)
@@ -25,6 +25,7 @@
 
 Lead software, data & ML engineer, mentor, and community builder — building in public, shipping production-grade systems, and making AI accessible through open source, benchmarks, and workshops.
 
+- 🥇 **Hackathon winner** — **1st place, [Reinvent the Wheel: A Tools for Science Hack](https://github.com/UoSDDNB/omics-agent)** with `omics-agent` · [Video](https://youtu.be/2D-3DKbywgo) · [Post](https://t.co/v5XEGeWenM)
 - 🛡️ **Security Champion** — builder of [AgentVetter](https://github.com/neomatrix369/agentvetter) ([hosted dashboard](https://neomatrix369.github.io/demos/agentvetter-dashboard/)), sandboxed MCP/AI skills security scanning
 - 🤖 **AI/ML Ambassador** — Kaggle Expert · KaggleX BIPOC Mentor · Certified AI Engineer · [Live builds on GitHub Pages](https://neomatrix369.github.io/)
 
@@ -34,6 +35,7 @@ Lead software, data & ML engineer, mentor, and community builder — building in
 
 | Project | What it does | Impact |
 |---|---|---|
+| [**omics-agent**](https://github.com/UoSDDNB/omics-agent) | **Winner, 1st place · Reinvent the Wheel: A Tools for Science Hack** — omics agent built with the UoSDDNB team. [Video ↗](https://youtu.be/2D-3DKbywgo) · [Post ↗](https://t.co/v5XEGeWenM) · [X ↗](https://x.com/theNeomatrix369/status/2120496764428194046) | **1st place** |
 | [**agentvetter**](https://github.com/neomatrix369/agentvetter) | Sandboxed security scanning for AI skills and MCP servers — heatmap dashboard, fail-closed agent guard. **[Hosted dashboard →](https://neomatrix369.github.io/demos/agentvetter-dashboard/)** `Agents` `Safety / security` `GenAI tooling` `MCP` | **16 ⭐ · Python · TypeScript** |
 | [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | **Winner (Track 1) · UK AI Agent Lab (Imperial × Google DeepMind)** — self-improving multi-agent research pipeline using Gemini & Mem0 MCP `Agents` `Multi-agent` `MCP` | **TypeScript** |
 | [**awesome-ai-ml-dl**](https://github.com/neomatrix369/awesome-ai-ml-dl) | Curated AI/ML/DL study notes and resources `LLM` `Education` | **1.7k+ ⭐** |
@@ -49,9 +51,10 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 
 | Build | What it does | Event |
 |---|---|---|
+| [**omics-agent**](https://github.com/UoSDDNB/omics-agent) | Omics agent built for the "Reinvent the Wheel: A Tools for Science Hack" (team repo under UoSDDNB). [Video ↗](https://youtu.be/2D-3DKbywgo) · [Post ↗](https://t.co/v5XEGeWenM) · [X ↗](https://x.com/theNeomatrix369/status/2120496764428194046) | **Winner, 1st place** · Reinvent the Wheel: A Tools for Science Hack |
 | [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | Self-improving multi-agent research pipeline (Gemini + Mem0 MCP), built in 150 minutes `Agents` `Multi-agent` `MCP` | **Winner, Track 1** · UK AI Agent Lab (Imperial × Google DeepMind) |
 | **Agent vs Wall Street** | Trading-agent entry (with Devansh Karia & Jack Marshall). [Post ↗](https://lnkd.in/p/emeGxSe4) | **2nd Accuracy · Winner Social Media Track** · AI Tinkerers London |
-| [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I took part in their post-training competition (1,540 submissions, 24 tracks). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) `LLM` `Fine-tuning` `Evaluation` | White Circle Halo Competition |
+| [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I entered the `ft-mistral` post-training track (1,540 submissions, 24 tracks): Ministral-3-8B fine-tuned with Halo SFT + LoRA on execution-verified Python output-prediction examples; frozen regression score 0/8 → 5/8 on one H100 (did not place). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) `LLM` `Fine-tuning` `Evaluation` | White Circle Halo Competition |
 | [**py-bug-trace**](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments) | 29-model Python bug-tracing sweep; Laguna-XS.2 inverted difficulty. [Explorer ↗](https://neomatrix369.github.io/demos/laguna-py-bug-trace/?view=explorer.html) · [One-pager ↗](https://neomatrix369.github.io/demos/laguna-py-bug-trace/?view=onepager.html) · [Hugging Face repo ↗](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments) · [Env docs ↗](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments/blob/main/environments/py_bug_trace/README.md) · [Reports guide ↗](https://huggingface.co/poolside-laguna-hackathon/laguna-eval-experiments/blob/main/environments/py_bug_trace/reports/README.md) · [Post ↗](https://lnkd.in/p/e8ernHbX) `LLM` `Evaluation` `Reproducible loop` | Poolside Research Hackathon (team Toolside) |
 | [**digital-twins**](https://github.com/neomatrix369/digital-twins) | Camera-driven policy for a UR12e robot arm in MuJoCo (scripted skills + SmolVLA track). [Field report ↗](https://huggingface.co/spaces/digital-twins-rc/reality-check) · [Models ↗](https://huggingface.co/digital-twins-rc) `Robotics / simulation` | Reality Check robotics hackathon |
 | **micro1 eval** | Do frontier models trust a stale source over a legitimate one? 6 models, 16 trap/twin tasks. [Video ↗](https://youtu.be/kneWQVwt1N0) · [Event ↗](https://www.hackerrank.com/event/micro1-eval-hackathon) | micro1 Eval Hackathon |
@@ -94,6 +97,8 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 
 Contributed to **[Adopt OpenJDK](https://adoptopenjdk.net/)** and **[GraalVM](https://www.graalvm.org/)** until ~2020/21 — lives on in **awesome-graal**.
 
+Also contributed to **[pridemap](https://github.com/FlynnLachendro/pridemap)** (PRIDE proteomics dataset finder; MaxQuant caching, telemetry and licence-handling PRs) and **[locus](https://github.com/hridaya423/locus)** (omics dataset search to nf-core samplesheets).
+
 </details>
 
 ---
@@ -124,6 +129,7 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 
 | Kind | Highlight | LinkedIn |
 |---|---|---|
+| **Win** | **Reinvent the Wheel: A Tools for Science Hack** — 1st place · [omics-agent](https://github.com/UoSDDNB/omics-agent) | [Repo ↗](https://github.com/UoSDDNB/omics-agent) · [Video ↗](https://youtu.be/2D-3DKbywgo) · [Post ↗](https://t.co/v5XEGeWenM) |
 | **Win** | **UK AI Agent Lab** (Imperial × Google DeepMind) — Winner, Track 1 · Self-Improving Research Team (with Shritesh Jamulkar) | [Repo ↗](https://github.com/neomatrix369/self-improving-teams) · [Post ↗](https://lnkd.in/p/e93UGCsW) |
 | **Win** | **Agent vs Wall Street** (AI Tinkerers London) — 2nd Accuracy Track · Winner Social Media Track (with Devansh Karia & Jack Marshall) | [Post ↗](https://lnkd.in/p/emeGxSe4) |
 | **Entry** | **White Circle Halo Competition** (Nov–Dec 2026) — `ft-mistral` track, team lead | [Write-up ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) |
