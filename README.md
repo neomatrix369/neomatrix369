@@ -25,6 +25,7 @@
 
 Lead software, data & ML engineer, mentor, and community builder — building in public, shipping production-grade systems, and making AI accessible through open source, benchmarks, and workshops.
 
+- 🥇 **Hackathon winner** — **1st place, [Reinvent the Wheel: A Tools for Science Hack](https://github.com/UoSDDNB/omics-agent)** with `omics-agent` · [Video](https://youtu.be/2D-3DKbywgo) · [Post](https://t.co/v5XEGeWenM)
 - 🛡️ **Security Champion** — builder of [AgentVetter](https://github.com/neomatrix369/agentvetter) ([hosted dashboard](https://neomatrix369.github.io/demos/agentvetter-dashboard/)), sandboxed MCP/AI skills security scanning
 - 🤖 **AI/ML Ambassador** — Kaggle Expert · KaggleX BIPOC Mentor · Certified AI Engineer · [Live builds on GitHub Pages](https://neomatrix369.github.io/)
 
@@ -34,6 +35,7 @@ Lead software, data & ML engineer, mentor, and community builder — building in
 
 | Project | What it does | Impact |
 |---|---|---|
+| [**omics-agent**](https://github.com/UoSDDNB/omics-agent) | **Winner, 1st place · Reinvent the Wheel: A Tools for Science Hack** — omics agent built with the UoSDDNB team. [Video ↗](https://youtu.be/2D-3DKbywgo) · [Post ↗](https://t.co/v5XEGeWenM) · [X ↗](https://x.com/theNeomatrix369/status/2120496764428194046) | **1st place** |
 | [**agentvetter**](https://github.com/neomatrix369/agentvetter) | Sandboxed security scanning for AI skills and MCP servers — heatmap dashboard, fail-closed agent guard. **[Hosted dashboard →](https://neomatrix369.github.io/demos/agentvetter-dashboard/)** `Agents` `Safety / security` `GenAI tooling` `MCP` | **16 ⭐ · Python · TypeScript** |
 | [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | **Winner (Track 1) · UK AI Agent Lab (Imperial × Google DeepMind)** — self-improving multi-agent research pipeline using Gemini & Mem0 MCP `Agents` `Multi-agent` `MCP` | **TypeScript** |
 | [**awesome-ai-ml-dl**](https://github.com/neomatrix369/awesome-ai-ml-dl) | Curated AI/ML/DL study notes and resources `LLM` `Education` | **1.7k+ ⭐** |
