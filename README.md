@@ -49,6 +49,7 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 
 | Build | What it does | Event |
 |---|---|---|
+| [**omics-agent**](https://github.com/UoSDDNB/omics-agent) | Omics agent built for the "Reinvent the Wheel: A Tools for Science Hack" (team repo under UoSDDNB). [Video ↗](https://youtu.be/2D-3DKbywgo) · [Post ↗](https://t.co/v5XEGeWenM) · [X ↗](https://x.com/theNeomatrix369/status/2120496764428194046) | **Winner, 1st place** · Reinvent the Wheel: A Tools for Science Hack |
 | [**self-improving-teams**](https://github.com/neomatrix369/self-improving-teams) | Self-improving multi-agent research pipeline (Gemini + Mem0 MCP), built in 150 minutes `Agents` `Multi-agent` `MCP` | **Winner, Track 1** · UK AI Agent Lab (Imperial × Google DeepMind) |
 | **Agent vs Wall Street** | Trading-agent entry (with Devansh Karia & Jack Marshall). [Post ↗](https://lnkd.in/p/emeGxSe4) | **2nd Accuracy · Winner Social Media Track** · AI Tinkerers London |
 | [**halo**](https://github.com/neomatrix369/halo) | Fork of White Circle's open-source Halo framework; I took part in their post-training competition (1,540 submissions, 24 tracks). [Competition ↗](https://whitecircle.com/halo/competition) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) · [Launch on X ↗](https://x.com/whitecircle/status/2125274360369815717) · [My write-up (ft-mistral track) ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) `LLM` `Fine-tuning` `Evaluation` | White Circle Halo Competition |
@@ -124,6 +125,7 @@ Hackathon outcomes and published benchmarks — each with LinkedIn posts. Also o
 
 | Kind | Highlight | LinkedIn |
 |---|---|---|
+| **Win** | **Reinvent the Wheel: A Tools for Science Hack** — 1st place · [omics-agent](https://github.com/UoSDDNB/omics-agent) | [Repo ↗](https://github.com/UoSDDNB/omics-agent) · [Video ↗](https://youtu.be/2D-3DKbywgo) · [Post ↗](https://t.co/v5XEGeWenM) |
 | **Win** | **UK AI Agent Lab** (Imperial × Google DeepMind) — Winner, Track 1 · Self-Improving Research Team (with Shritesh Jamulkar) | [Repo ↗](https://github.com/neomatrix369/self-improving-teams) · [Post ↗](https://lnkd.in/p/e93UGCsW) |
 | **Win** | **Agent vs Wall Street** (AI Tinkerers London) — 2nd Accuracy Track · Winner Social Media Track (with Devansh Karia & Jack Marshall) | [Post ↗](https://lnkd.in/p/emeGxSe4) |
 | **Entry** | **White Circle Halo Competition** (Nov–Dec 2026) — `ft-mistral` track, team lead | [Write-up ↗](https://huggingface.co/spaces/neomatrix369/python-output-precisely) · [Winners ↗](https://whitecircle.com/halo/competition/submissions) |
