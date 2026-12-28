@@ -95,6 +95,8 @@ Built under time pressure, shipped with demos and write-ups. Private-repo entrie
 
 Contributed to **[Adopt OpenJDK](https://adoptopenjdk.net/)** and **[GraalVM](https://www.graalvm.org/)** until ~2020/21 — lives on in **awesome-graal**.
 
+Also contributed to **[pridemap](https://github.com/FlynnLachendro/pridemap)** (PRIDE proteomics dataset finder; MaxQuant caching, telemetry and licence-handling PRs) and **[locus](https://github.com/hridaya423/locus)** (omics dataset search to nf-core samplesheets).
+
 </details>
 
 ---
