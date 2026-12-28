@@ -2,7 +2,7 @@
 
 # Mani Sarkar
 
-**`🤖 Certified AI Engineer · 🏆 4× Kaggle Expert · 💬 Speaker · Open Source Advocate · Software Craftsperson · ☕ Java Champion`**
+**`🤖 Certified AI Engineer · 🧪 Evals · 📏 Benchmarking · 🎯 Post-training · 🔁 RL · 🏆 4× Kaggle Expert · 💬 Speaker · Open Source Advocate · Software Craftsperson · ☕ Java Champion`**
 
 [![Twitter](https://img.shields.io/badge/Twitter-theNeomatrix369-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](http://twitter.com/theNeomatrix369/)
 [![Mastodon](https://img.shields.io/badge/Mastodon-neomatrix369-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.online/@neomatrix369)
